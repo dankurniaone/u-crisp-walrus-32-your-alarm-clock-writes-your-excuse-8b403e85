@@ -1,0 +1,9 @@
+# Your Alarm Clock Writes Your Excuse Note
+
+One line for the [make.fun bounty](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85). The clock kept its word. Maya did not show up.
+
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/dankurniaone/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/dankurniaone/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85)
+
+Run it with `python3 main.py`. It writes the note to `entry.txt` in the output folder.
